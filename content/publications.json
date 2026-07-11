@@ -1,56 +1,65 @@
 [
   {
-    "source": "CV_Eesti.pdf",
+    "source": "user_provided",
     "authors": "M. Liutkevičius and S. B. Yahia",
     "title": "Research Roadmap for Designing a Virtual Competence Assistant for the European Labour Market",
     "venue": "Knowledge-Based and Intelligent Information & Engineering Systems: Proceedings of the 26th International Conference (KES2022), Procedia Computer Science",
-    "details": "207:2404–2413",
+    "details": "207:2404-2413, 2022",
     "year": 2022,
     "url": ""
   },
   {
-    "source": "CV_Eesti.pdf",
+    "source": "user_provided",
     "authors": "M. Liutkevičius, M. Weck, and S. B. Yahia",
     "title": "Understanding the Challenges of Today’s Labor Market Service Provision in the EU",
     "venue": "Human Factors, Business Management and Society",
-    "details": "97(97)",
+    "details": "97(97), 2023",
     "year": 2023,
     "url": ""
   },
   {
-    "source": "CV_Eesti.pdf",
+    "source": "user_provided",
     "authors": "M. Liutkevičius and R. Erlenheim",
     "title": "Validating the usage of Occupational Classification Systems in the Process of Creating a National Virtual Competency Assistant within the EU Labor Market",
     "venue": "ICEGOV ’21: Proceedings of the 14th International Conference on Theory and Practice of Electronic Governance",
-    "details": "7:254–259",
+    "details": "7:254-259, 2022",
     "year": 2022,
     "url": ""
   },
   {
-    "source": "CV_Eesti.pdf",
+    "source": "user_provided",
     "authors": "M. Liutkevičius, S. Nõmmik, Piyumi, M. Weck, and S. Yahia",
     "title": "In Pursuit of AI Excellence in Public Employment Services: Identifying the Requirements",
-    "venue": "TalTech Journal of European Studies",
-    "details": "eISSN2674-4619; ISSN2674-4600, Vol. 14 (2024), Issue 2 (40)",
+    "venue": "TalTech Journal of European Studies (eISSN2674-4619; ISSN2674-4600)",
+    "details": "Vol. 14 (2024), Issue 2 (40)",
     "year": 2024,
     "url": ""
   },
   {
-    "source": "CV_Eesti.pdf",
+    "source": "user_provided",
     "authors": "M. Liutkevičius and S. B. Yahia",
     "title": "The Use of Artificial Intelligence in Job Seeking and Competence Development",
     "venue": "Human Factors, Business Management and Society",
-    "details": "56:128–136",
+    "details": "56:128-136, 2022",
     "year": 2022,
     "url": ""
   },
   {
-    "source": "CV_Eesti.pdf",
+    "source": "user_provided",
     "authors": "M. Liutkevičius, M. Kõosaar, and S. B. Yahia",
     "title": "Designing a Proof of Concept for a Virtual Competence Assistant",
     "venue": "Human Factors, Business Management and Society. International Conference",
-    "details": "135:1–9",
+    "details": "135:1-9, 2024",
     "year": 2024,
     "url": ""
+  },
+  {
+    "source": "user_provided",
+    "authors": "Liutkevičius, Markko; Pappel, Karl Ivory; Butt, Sidra Azmat; Pappel, Ingrid",
+    "title": "Automatization of cross-border customs declaration: Potential and challenges : A case study of the Estonian customs authority",
+    "venue": "Electronic Government : 19th IFIP WG 8.5 International Conference, EGOV 2020, Linköping, Sweden, August 31 - September 2, 2020, Proceedings",
+    "details": "Cham: Springer, 96-109. (Lecture Notes of Computer Science; 12219). DOI: 10.1007/978-3-030-57599-1_8",
+    "year": 2020,
+    "url": "https://doi.org/10.1007/978-3-030-57599-1_8"
   }
 ]
