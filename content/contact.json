@@ -19,5 +19,9 @@
     "value": "https://www.etis.ee/CV/Markko_Liutkevicius",
     "publish": true
   },
+  "etisEnglish": {
+    "value": "https://www.etis.ee/CV/Markko_Liutkevicius/eng/",
+    "publish": true
+  },
   "otherLinks": []
 }

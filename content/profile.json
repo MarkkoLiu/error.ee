@@ -72,7 +72,10 @@
       "et": "ETIS profiil",
       "en": "ETIS profile"
     },
-    "url": "https://www.etis.ee/CV/Markko_Liutkevicius",
+    "url": {
+      "et": "https://www.etis.ee/CV/Markko_Liutkevicius",
+      "en": "https://www.etis.ee/CV/Markko_Liutkevicius/eng/"
+    },
     "notes": "User requested ETIS profile as the public link instead of LinkedIn."
   }
 }
