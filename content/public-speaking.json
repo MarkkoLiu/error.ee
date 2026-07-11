@@ -1,0 +1,158 @@
+[
+  {
+    "source": "user_provided",
+    "title": {
+      "et": "Kriitiline intsident: Kas vibe-koodimine aitab e-riigis raha säästa?",
+      "en": "Critical Incident: Can vibe coding help save money in the e-state?"
+    },
+    "event": {
+      "et": "Kriitiline intsident",
+      "en": "Critical Incident"
+    },
+    "dateLabel": "01.07",
+    "year": null,
+    "format": "video",
+    "topicTags": [
+      "vibe coding",
+      "e-state",
+      "public-sector digital services"
+    ],
+    "url": "https://www.youtube.com/watch?v=pWVSbl2cCl8",
+    "notes": "Year not provided in source text."
+  },
+  {
+    "source": "user_provided",
+    "title": {
+      "et": "Panel discussion | Building Trustworthy AI for Public Services | Rootcode Connect",
+      "en": "Panel discussion | Building Trustworthy AI for Public Services | Rootcode Connect"
+    },
+    "event": {
+      "et": "Rootcode Connect",
+      "en": "Rootcode Connect"
+    },
+    "dateLabel": "",
+    "year": null,
+    "format": "panel discussion video",
+    "topicTags": [
+      "trustworthy AI",
+      "public services",
+      "AI governance"
+    ],
+    "image": "/images/speaking-events/Rootcode-2.png",
+    "url": "https://www.youtube.com/watch?v=yVbJQjZnyhE&t=13s",
+    "notes": "Date and year not provided in source text."
+  },
+  {
+    "source": "user_provided",
+    "title": {
+      "et": "Kratitreff 2025",
+      "en": "Kratitreff 2025"
+    },
+    "event": {
+      "et": "Kratitreff",
+      "en": "Kratitreff"
+    },
+    "dateLabel": "2025",
+    "year": 2025,
+    "format": "video",
+    "topicTags": [
+      "AI",
+      "public sector",
+      "Estonian AI community"
+    ],
+    "image": "/images/speaking-events/IMG_2754.jpg",
+    "images": [
+      "/images/speaking-events/IMG_2754.jpg"
+    ],
+    "url": "https://youtu.be/fHfxU03ZnSE?si=JDY9fcjrqXc5OMLS",
+    "notes": ""
+  },
+  {
+    "source": "user_provided",
+    "title": {
+      "et": "Konverents „Usaldusest ja usaldatavusest 2025: Läbipaistvad ja privaatsed TI-assistendid riigisüsteemides”",
+      "en": "Conference “Trust and Trustworthiness 2025: Transparent and Private AI Assistants in State Systems”"
+    },
+    "event": {
+      "et": "Usaldusest ja usaldatavusest 2025",
+      "en": "Trust and Trustworthiness 2025"
+    },
+    "dateLabel": "2025",
+    "year": 2025,
+    "format": "conference video",
+    "topicTags": [
+      "trustworthy AI",
+      "AI assistants",
+      "privacy",
+      "state systems"
+    ],
+    "image": "/images/speaking-events/7801-Rene-Riisalu-www.fotograaf.ee.jpg",
+    "images": [
+      {
+        "path": "/images/speaking-events/7801-Rene-Riisalu-www.fotograaf.ee.jpg",
+        "author": "Rene Riisalu",
+        "alt": {
+          "et": "Markko Liutkevičius esinemas konverentsil „Usaldusest ja usaldatavusest 2025“. Foto: Rene Riisalu.",
+          "en": "Markko Liutkevičius speaking at the “Trust and Trustworthiness 2025” conference. Photo: Rene Riisalu."
+        }
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=AVqyuoRys9M&t=1410s",
+    "notes": ""
+  },
+  {
+    "source": "user_provided",
+    "title": {
+      "et": "Pilvepäev 2026. Kas TI muudab riigi kiiremaks või lihtsalt kallimaks?",
+      "en": "Cloud Day 2026. Will AI make the state faster or just more expensive?"
+    },
+    "event": {
+      "et": "Pilvepäev 2026",
+      "en": "Cloud Day 2026"
+    },
+    "dateLabel": "2026",
+    "year": 2026,
+    "format": "video",
+    "topicTags": [
+      "AI",
+      "public-sector efficiency",
+      "state services",
+      "cloud"
+    ],
+    "url": "https://www.youtube.com/watch?v=MpukoieAleA&t=345s",
+    "notes": ""
+  },
+  {
+    "source": "user_provided",
+    "title": {
+      "et": "Interneti Päev 2026: “Loovkoodimine: revolutsioon või pelgalt illusioon?”",
+      "en": "Internet Day 2026: “Creative coding: revolution or merely an illusion?”"
+    },
+    "event": {
+      "et": "Interneti Päev 2026",
+      "en": "Internet Day 2026"
+    },
+    "dateLabel": "2026",
+    "year": 2026,
+    "format": "video",
+    "topicTags": [
+      "creative coding",
+      "vibe coding",
+      "software development",
+      "AI"
+    ],
+    "image": "/images/speaking-events/20260414_Interneti Päev_Mailis Vahenurm_81.jpg",
+    "images": [
+      {
+        "path": "/images/speaking-events/20260414_Interneti Päev_Mailis Vahenurm_81.jpg",
+        "author": "Mailis Vahenurm",
+        "alt": {
+          "et": "Markko Liutkevičius esinemas Interneti Päeval 2026. Foto: Mailis Vahenurm.",
+          "en": "Markko Liutkevičius speaking at Internet Day 2026. Photo: Mailis Vahenurm."
+        }
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=dBCrkoNwCsI",
+    "notes": ""
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "source": "user_provided",
+    "awardProvider": {
+      "et": "Justiits- ja Digiministeerium",
+      "en": "Ministry of Justice and Digital Affairs"
+    },
+    "awardCategory": {
+      "et": "Andmevaldkonna eripreemia doktoriõppe üliõpilasele",
+      "en": "Special data-field award for a doctoral student"
+    },
+    "amount": {
+      "value": 1500,
+      "currency": "EUR"
+    },
+    "recipient": "Markko Liutkevičius",
+    "affiliation": {
+      "et": "Tallinna Tehnikaülikool",
+      "en": "Tallinn University of Technology"
+    },
+    "competitionWork": {
+      "et": "Avalike tööturuteenuste parendamine tehisintellektil põhineva virtuaalse kompetentsiassistendiga",
+      "en": "Improving public employment services with an AI-based virtual competence assistant"
+    },
+    "supervisors": [
+      "Sadok Ben Yahia",
+      "Innar Liiv"
+    ],
+    "year": null,
+    "notes": "Year not provided in source text."
+  },
+  {
+    "source": "user_provided",
+    "awardProvider": {
+      "et": "Rahandusministeerium",
+      "en": "Ministry of Finance"
+    },
+    "awardCategory": {
+      "et": "Eripreemia doktoriõppe üliõpilasele",
+      "en": "Special award for a doctoral student"
+    },
+    "amount": {
+      "value": 1200,
+      "currency": "EUR"
+    },
+    "recipient": "Markko Liutkevičius",
+    "affiliation": {
+      "et": "Tallinna Tehnikaülikool",
+      "en": "Tallinn University of Technology"
+    },
+    "competitionWork": {
+      "et": "Avalike tööturuteenuste parendamine tehisintellektil põhineva virtuaalse kompetentsiassistendiga",
+      "en": "Improving public employment services with an AI-based virtual competence assistant"
+    },
+    "supervisors": [
+      "Sadok Ben Yahia",
+      "Innar Liiv"
+    ],
+    "year": null,
+    "notes": "Year not provided in source text."
+  }
+]

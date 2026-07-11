@@ -1,0 +1,66 @@
+[
+  {
+    "name": {
+      "et": "Bürokratt",
+      "en": "Bürokratt"
+    },
+    "source": "user_provided",
+    "status": "active",
+    "role": {
+      "et": "RIA-s juhitav põhiprojekt",
+      "en": "Main project led at RIA"
+    },
+    "summary": {
+      "et": "Bürokratt seostub avaliku sektori kodanikule suunatud teenuste ja tehisintellekti praktilise rakendamisega.",
+      "en": "Bürokratt relates to citizen-facing public-sector services and the practical application of artificial intelligence."
+    },
+    "problem": "",
+    "approach": "",
+    "aiMethods": [],
+    "technologies": [],
+    "outcomes": [],
+    "links": [],
+    "image": "",
+    "needsReview": true
+  },
+  {
+    "name": {
+      "et": "Virtuaalne kompetentsiassistent",
+      "en": "Virtual Competence Assistant"
+    },
+    "source": "inferred_from_publications",
+    "status": "needs_details",
+    "summary": {
+      "et": "Uurimis- ja kontseptsioonitõestuse töö virtuaalsete kompetentsiassistentide rakendamiseks tööturuteenustes.",
+      "en": "Research and proof-of-concept work around virtual competence assistants for labour-market services."
+    },
+    "problem": "",
+    "approach": "",
+    "aiMethods": [],
+    "technologies": [],
+    "outcomes": [],
+    "links": [],
+    "image": "",
+    "needsReview": true
+  },
+  {
+    "name": {
+      "et": "Tehisintellekt avalikes tööturuteenustes",
+      "en": "AI in Public Employment Services"
+    },
+    "source": "inferred_from_publications_and_supervised_theses",
+    "status": "needs_details",
+    "summary": {
+      "et": "Uurimis- ja rakendustöö AI-toega lahenduste nõuete ja rakendatavuse kohta avalikes tööturuteenustes.",
+      "en": "Research and applied work on requirements and applicability of AI-supported solutions in public employment services."
+    },
+    "problem": "",
+    "approach": "",
+    "aiMethods": [],
+    "technologies": [],
+    "outcomes": [],
+    "links": [],
+    "image": "",
+    "needsReview": true
+  }
+]

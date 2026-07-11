@@ -1,0 +1,78 @@
+{
+  "source": {
+    "file": "CV_Eesti.pdf",
+    "extractedAt": "2026-07-11",
+    "language": "et"
+  },
+  "siteLanguages": [
+    "et",
+    "en"
+  ],
+  "primaryLanguage": "et",
+  "audience": {
+    "type": "general",
+    "goal": "visibility",
+    "description": {
+      "et": "Üldine nähtavus ja saavutuste koondamine avalikuks portfoolioks.",
+      "en": "General visibility and a public portfolio of accomplishments."
+    }
+  },
+  "focus": {
+    "et": "Keskne fookus ja huvi: tehisintellekti uurimine ja rakendamine avaliku sektori kodanikule suunatud teenustes.",
+    "en": "Central focus and interest: research and application of artificial intelligence in citizen-facing public-sector services."
+  },
+  "recognitionSummary": {
+    "et": "Tunnustatud doktoriõppe konkursitöö eest, mis käsitleb avalike tööturuteenuste parendamist tehisintellektil põhineva virtuaalse kompetentsiassistendiga.",
+    "en": "Recognized for doctoral-level competition work on improving public employment services with an AI-based virtual competence assistant.",
+    "needsReview": true
+  },
+  "publicSpeakingSummary": {
+    "et": "Esineb avalikel aruteludel ja konverentsidel teemadel nagu usaldusväärne tehisintellekt avalikes teenustes, TI-assistendid riigisüsteemides ning loov- ja vibe-koodimise mõju e-riigile.",
+    "en": "Speaks at public discussions and conferences on trustworthy AI for public services, AI assistants in state systems, and the impact of creative and vibe coding on the e-state.",
+    "needsReview": true
+  },
+  "teachingSummary": {
+    "et": "Annab TalTechis magistritaseme kursust tehisintellekti rakendamisest avalikus sektoris.",
+    "en": "Lectures a master's-level course at TalTech on implementing AI in the public sector.",
+    "needsReview": true
+  },
+  "supervisionSummary": {
+    "et": "Juhendanud kuut magistritööd tehisintellekti, avalike tööturuteenuste, e-kaubanduse ja masinõppe rakenduste teemadel.",
+    "en": "Supervised six master's theses on AI, public employment services, e-commerce, and machine-learning applications.",
+    "needsReview": true
+  },
+  "name": "Markko Liutkevičius",
+  "images": {
+    "headshot": "/images/photo-1674556277237.jpg",
+    "speakingEventsDirectory": "/images/speaking-events/",
+    "notes": "Rename the headshot file later if desired; current path matches the uploaded image found in public/images."
+  },
+  "currentTitle": "Tehisintellekti ja innovatsiooni talituse juhataja",
+  "currentOrganization": "Riigi Infosüsteemi Amet",
+  "department": "Personaalriigi osakond",
+  "location": "Tallinn, Eesti",
+  "portfolioPositioning": {
+    "draftEstonian": "Tehisintellekti ja innovatsiooni eestvedaja ning uurija, kelle töö keskendub avaliku sektori kodanikule suunatud teenustele ning praktilisele tehisintellekti rakendamisele.",
+    "draftEnglish": "AI and innovation leader and researcher focused on citizen-facing public-sector services and practical adoption of artificial intelligence.",
+    "needsReview": true
+  },
+  "bio": {
+    "short": {
+      "et": "Markko Liutkevičius töötab tehisintellekti, innovatsiooni ja avaliku sektori digiteenuste ristumiskohas, keskendudes sellele, kuidas AI saab toetada kodanikule suunatud teenuseid ja personaalsemat riiki.",
+      "en": "Markko Liutkevičius works at the intersection of artificial intelligence, innovation, and public-sector digital services, focusing on how AI can support citizen-facing services."
+    },
+    "long": {
+      "et": "",
+      "en": ""
+    },
+    "notes": "Short bilingual bio drafted from user direction and CV. Long bio still needs manual review before publishing."
+  },
+  "primaryCallToAction": {
+    "label": {
+      "et": "ETIS profiil",
+      "en": "ETIS profile"
+    },
+    "url": "https://www.etis.ee/CV/Markko_Liutkevicius",
+    "notes": "User requested ETIS profile as the public link instead of LinkedIn."
+  }
+}

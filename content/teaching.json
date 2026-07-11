@@ -1,0 +1,33 @@
+[
+  {
+    "source": "user_provided",
+    "institution": {
+      "et": "Tallinna Tehnikaülikool",
+      "en": "Tallinn University of Technology"
+    },
+    "level": {
+      "et": "magistriõpe",
+      "en": "master's level"
+    },
+    "courseTitle": {
+      "et": "Tehisintellekti rakendamine avalikus sektoris",
+      "en": "Implementing AI in the Public Sector"
+    },
+    "role": {
+      "et": "lektor",
+      "en": "lecturer"
+    },
+    "topicTags": [
+      "AI implementation",
+      "public sector",
+      "public services",
+      "AI governance"
+    ],
+    "summary": {
+      "et": "Magistriõppe taseme kursus tehisintellekti rakendamisest avalikus sektoris.",
+      "en": "Master's-level course on implementing artificial intelligence in the public sector."
+    },
+    "year": null,
+    "notes": "Year or semester not provided."
+  }
+]

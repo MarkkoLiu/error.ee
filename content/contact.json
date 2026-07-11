@@ -1,0 +1,23 @@
+{
+  "source": "CV_Eesti.pdf",
+  "visibilityPolicy": "etis_profile_only",
+  "email": {
+    "value": "markko.liutkevicius@ria.ee",
+    "publish": false,
+    "notes": "Do not publish. User requested ETIS profile as the public link."
+  },
+  "phone": {
+    "value": "+372 5065 009",
+    "publish": false,
+    "notes": "Do not publish. User requested ETIS profile as the public link."
+  },
+  "linkedin": {
+    "value": "https://www.linkedin.com/in/markko-liutkevi%C4%8Dius-090b2228/",
+    "publish": false
+  },
+  "etis": {
+    "value": "https://www.etis.ee/CV/Markko_Liutkevicius",
+    "publish": true
+  },
+  "otherLinks": []
+}

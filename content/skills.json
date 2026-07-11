@@ -1,0 +1,99 @@
+{
+  "source": "CV_Eesti.pdf",
+  "explicitSkills": [],
+  "inferredThemes": [
+    {
+      "category": {
+        "et": "Tehisintellekt",
+        "en": "Artificial intelligence"
+      },
+      "items": [
+        {
+          "et": "tehisintellekti rakendamine avalikes tööturuteenustes",
+          "en": "AI adoption in public employment services"
+        },
+        {
+          "et": "virtuaalsed kompetentsiassistendid",
+          "en": "virtual competence assistants"
+        },
+        {
+          "et": "AI-toega tööotsing ja kompetentside arendamine",
+          "en": "AI-supported job seeking and competence development"
+        },
+        {
+          "et": "ametite ja oskuste klassifikatsioonisüsteemid",
+          "en": "occupational classification systems"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "category": {
+        "et": "Avaliku sektori digiteenused",
+        "en": "Public-sector digital services"
+      },
+      "items": [
+        {
+          "et": "tööturuteenuste moderniseerimine",
+          "en": "labour-market service modernization"
+        },
+        {
+          "et": "e-valitsemine",
+          "en": "electronic governance"
+        },
+        {
+          "et": "kodanikule suunatud teenuste arendamine",
+          "en": "citizen-facing service development"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "category": {
+        "et": "Juhtimine ja infoturve",
+        "en": "Leadership and security"
+      },
+      "items": [
+        {
+          "et": "tehisintellekti ja innovatsiooni juhtimine",
+          "en": "AI and innovation leadership"
+        },
+        {
+          "et": "infoturbe juhtimine",
+          "en": "information security leadership"
+        },
+        {
+          "et": "infohaldus",
+          "en": "information management"
+        },
+        {
+          "et": "IT-projektide juhtimine",
+          "en": "IT project management"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "category": {
+        "et": "Teadus ja juhendamine",
+        "en": "Research and supervision"
+      },
+      "items": [
+        {
+          "et": "teaduspublikatsioonid",
+          "en": "academic publishing"
+        },
+        {
+          "et": "magistritööde juhendamine",
+          "en": "master's thesis supervision"
+        },
+        {
+          "et": "nõuete ja vajaduste uurimine",
+          "en": "requirements research"
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "notes": "The CV does not list a dedicated skills section. These themes are inferred from roles, publications, and supervised theses; review before rendering them as claims."
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "source": "CV_Eesti.pdf",
+    "startYear": 2019,
+    "endYear": 2024,
+    "institution": "Tallinna Tehnikaülikool",
+    "faculty": "Infotehnoloogia teaduskond",
+    "program": "Arvutiteaduse doktoriõpingud",
+    "degree": "doctoral studies",
+    "image": "/images/speaking-events/IMG_1701.jpg",
+    "imageCaption": {
+      "et": "Doktoridiplomi vastuvõtmine TalTechis 2024",
+      "en": "Receiving PhD diploma at TalTech in 2024"
+    }
+  },
+  {
+    "source": "CV_Eesti.pdf",
+    "startYear": 2012,
+    "endYear": 2014,
+    "institution": "Tartu Ülikool",
+    "program": "Virtuaalkeskkondade disain ja arendus",
+    "degree": "MA"
+  },
+  {
+    "source": "CV_Eesti.pdf",
+    "startYear": 2012,
+    "endYear": 2014,
+    "institution": "Aalborgi Ülikool",
+    "program": "Rahvusvahelise tehnoloogia juhtimine",
+    "degree": "MSc"
+  },
+  {
+    "source": "CV_Eesti.pdf",
+    "startYear": 2002,
+    "endYear": 2006,
+    "institution": "Tallinna Tehnikaülikool",
+    "program": "Informaatika",
+    "degree": "BSc"
+  }
+]

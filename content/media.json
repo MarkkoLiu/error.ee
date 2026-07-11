@@ -1,0 +1,64 @@
+{
+  "source": "local_files",
+  "headshot": {
+    "path": "/images/photo-1674556277237.jpg",
+    "usage": "profile headshot",
+    "assigned": true
+  },
+  "speakingEventPhotos": [
+    {
+      "path": "/images/speaking-events/Rootcode-2.png",
+      "usage": "Rootcode Connect panel",
+      "assigned": true
+    },
+    {
+      "path": "/images/speaking-events/20260414_Interneti Päev_Mailis Vahenurm_81.jpg",
+      "usage": "Interneti Päev 2026",
+      "assigned": true,
+      "author": "Mailis Vahenurm",
+      "alt": {
+        "et": "Markko Liutkevičius esinemas Interneti Päeval 2026. Foto: Mailis Vahenurm.",
+        "en": "Markko Liutkevičius speaking at Internet Day 2026. Photo: Mailis Vahenurm."
+      },
+      "notes": "Filename contains a space and a non-ASCII character. It can work, but a web-safe rename is recommended before final build."
+    },
+    {
+      "path": "/images/speaking-events/7801-Rene-Riisalu-www.fotograaf.ee.jpg",
+      "usage": "Usaldusest ja usaldatavusest 2025",
+      "assigned": true,
+      "author": "Rene Riisalu",
+      "alt": {
+        "et": "Markko Liutkevičius esinemas konverentsil „Usaldusest ja usaldatavusest 2025“. Foto: Rene Riisalu.",
+        "en": "Markko Liutkevičius speaking at the “Trust and Trustworthiness 2025” conference. Photo: Rene Riisalu."
+      },
+      "notes": "Photo credit appears to be in filename: Rene Riisalu / fotograaf.ee."
+    },
+    {
+      "path": "/images/speaking-events/IMG_2754.jpg",
+      "usage": "Kratitreff 2025",
+      "assigned": true,
+      "notes": ""
+    },
+    {
+      "path": "/images/speaking-events/IMG_1701.jpg",
+      "usage": "Receiving PhD diploma at TalTech in 2024",
+      "assigned": true,
+      "notes": "Education/recognition photo, not a speaking-event photo."
+    }
+  ],
+  "educationAndRecognitionPhotos": [
+    {
+      "path": "/images/speaking-events/IMG_1701.jpg",
+      "usage": {
+        "et": "Doktoridiplomi vastuvõtmine TalTechis 2024",
+        "en": "Receiving PhD diploma at TalTech in 2024"
+      },
+      "assigned": true
+    }
+  ],
+  "recommendedImageFolders": {
+    "speakingEvents": "/images/speaking-events/",
+    "projects": "/images/projects/",
+    "logos": "/images/logos/"
+  }
+}
