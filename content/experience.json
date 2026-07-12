@@ -1,5 +1,17 @@
 [
   {
+    "source": "user_provided",
+    "startYear": 2020,
+    "endYear": null,
+    "dateLabel": "2020–…",
+    "organization": "Tallinna Tehnikaülikool",
+    "role": "Teadlane",
+    "roleEn": "Researcher",
+    "summary": "",
+    "highlights": [],
+    "portfolioNotes": "Add research focus or group details if you want them shown publicly."
+  },
+  {
     "source": "CV_Eesti.pdf",
     "startYear": 2024,
     "endYear": null,
